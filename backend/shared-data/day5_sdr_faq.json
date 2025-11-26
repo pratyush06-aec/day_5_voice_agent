@@ -1,0 +1,26 @@
+[
+  {
+    "id": "product_overview",
+    "question": "What does Starlight Digital Labs do?",
+    "answer": "Starlight Digital Labs is a workflow automation platform that helps Indian startups automate repetitive business processes such as approvals, notifications, and integrations.",
+    "tags": ["product", "overview", "what you do"]
+  },
+  {
+    "id": "target_customers",
+    "question": "Who is Starlight Digital Labs for?",
+    "answer": "Starlight Digital Labs is designed for early-stage to growth-stage SaaS companies, agencies, and small teams that want to automate internal workflows without a dedicated engineering team.",
+    "tags": ["who is this for", "customers"]
+  },
+  {
+    "id": "pricing",
+    "question": "Do you have a free tier?",
+    "answer": "Yes, Starlight Digital Labs offers a free tier for up to 3 workflows and 1,000 runs per month. Paid plans start at INR 1,999 per month for growing teams.",
+    "tags": ["pricing", "free tier", "plans"]
+  },
+  {
+    "id": "support",
+    "question": "What support do you provide?",
+    "answer": "We provide email and chat support for all plans, with priority support for business customers.",
+    "tags": ["support"]
+  }
+]
